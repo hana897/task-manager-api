@@ -1,0 +1,12 @@
+# Ignore Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore Database
+tasks.db
+
+# Ignore OS files
+.DS_Store
